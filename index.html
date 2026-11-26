@@ -12,6 +12,20 @@
   </head>
   <body>
     <div id="root"></div>
+    <link rel="stylesheet" href="/brainy-widget.css" />
+    <script>
+      window.BRAINY_WIDGET = {
+        site: 'support',
+        gifsBase: '/brainy/',
+        subtitle: 'Support SmarTok',
+        chips: [
+          'How do donations work?',
+          'What does my money pay for?',
+          'What are the contribution tiers?'
+        ]
+      };
+    </script>
     <script type="module" src="/src/main.jsx"></script>
+    <script src="/brainy-widget.js" defer></script>
   </body>
 </html>
